@@ -194,7 +194,8 @@ def load_artifacts(session_numbers: set[int]) -> tuple[list[dict], list[str]]:
 # -------------------------------------------------------------- rendering
 
 def link(entry: dict, label: str) -> str:
-    return f'<a href="{esc_attr(pdf_href(entry))}">{esc(label)}</a>'
+    # Files open in a new tab; noopener keeps the new tab from controlling this one.
+    return f'<a href="{esc_attr(pdf_href(entry))}" target="_blank" rel="noopener">{esc(label)}</a>'
 
 
 def links_list(items: list[str], indent: str) -> list[str]:
