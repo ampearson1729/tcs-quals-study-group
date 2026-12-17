@@ -1,0 +1,408 @@
+/* TCS Quals Study Group — approved dark schedule theme */
+
+:root {
+  --bg: #0d1217;            /* page background */
+  --row-alt: #1b2535;       /* alternating row */
+  --header-row: #191f29;    /* table header row */
+  --border: #30373e;        /* table borders and rules */
+  --orange: #ff8c3c;
+  --text: #e8edf3;          /* primary text */
+  --text-body: #c5ccd4;     /* topic descriptions */
+  --text-secondary: #939da8;
+  --link: #5ca9ff;
+  --link-hover: #93c6ff;
+
+  --badge-ra-text: #bdd3ee;
+  --badge-ra-border: #3f4d61;
+  --badge-co-text: #f1cdb0;
+  --badge-co-border: #634b3b;
+  --badge-supp-text: #c3c9d0;
+  --badge-supp-border: #474e56;
+
+  --page-max: 103.75rem;    /* 1660px */
+  --pad: 3.625rem;          /* 58px desktop side padding */
+  --font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (max-width: 47.99rem) {
+  :root { --pad: 1.25rem; } /* 20px mobile padding */
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  color-scheme: dark;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 0 var(--pad) 3rem;
+}
+
+/* ---------- Utilities ---------- */
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--header-row);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.skip-link:focus { top: 1rem; }
+
+/* ---------- Links and focus ---------- */
+
+a {
+  color: var(--link);
+  text-decoration-line: underline;
+  text-decoration-color: rgb(92 169 255 / 0.35);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--link-hover);
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+abbr[title] { text-decoration: none; cursor: help; }
+
+/* ---------- Header and navigation ---------- */
+
+.site-header { padding-top: 3.25rem; }
+
+.site-title {
+  margin: 0;
+  font-size: clamp(2rem, 1.55rem + 1.9vw, 2.625rem); /* 42px on desktop */
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.subtitle {
+  margin: 0.85rem 0 1.75rem;
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.site-nav {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 1.1rem 0 1.75rem;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding: 0.25rem 0 0.4rem;
+  border-bottom: 3px solid transparent;
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav a:hover { color: var(--text); }
+
+.site-nav a[aria-current="true"] {
+  color: var(--orange);
+  border-bottom-color: var(--orange);
+}
+
+/* ---------- Sections ---------- */
+
+main > section { scroll-margin-top: 1.5rem; }
+
+#schedule { margin-top: 3.75rem; }
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 3px solid var(--orange);
+  margin-bottom: 1.5rem; /* ~24px between the rule and the table */
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 1.3rem + 0.9vw, 1.8125rem); /* 29px on desktop */
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--orange);
+}
+
+.session-count {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* ---------- Schedule table ---------- */
+
+.table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+.table-wrap:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+}
+
+.schedule {
+  width: 100%;
+  min-width: 75rem; /* keep all six columns readable; the wrapper scrolls */
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.schedule .col-num { width: 4%; }
+.schedule .col-date { width: 8%; }
+.schedule .col-presenters { width: 14%; }
+.schedule .col-topic { width: 40%; }
+.schedule .col-artifacts { width: 10%; }
+.schedule .col-sources { width: 24%; }
+
+.schedule th,
+.schedule td {
+  padding: 1.375rem 1.125rem 1.625rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.schedule thead th {
+  padding-block: 1.25rem;
+  background: var(--header-row);
+  color: var(--orange);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.schedule tbody tr:nth-child(odd) { background: var(--bg); }
+.schedule tbody tr:nth-child(even) { background: var(--row-alt); }
+
+.schedule tbody th.num {
+  color: var(--text-secondary);
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.schedule .date {
+  color: var(--text-secondary);
+  font-size: 1.0625rem;
+}
+
+.schedule .date time { white-space: nowrap; }
+
+.names {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.names li { line-height: 1.8; }
+
+.topic-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text);
+}
+
+.topic-desc {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--text-body);
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.badge {
+  padding: 0.2rem 0.5rem;
+  border: 1px solid var(--badge-supp-border);
+  border-radius: 4px;
+  font-size: 0.8125rem; /* 13px */
+  line-height: 1.3;
+  color: var(--badge-supp-text);
+}
+
+.badge-ra { color: var(--badge-ra-text); border-color: var(--badge-ra-border); }
+.badge-co { color: var(--badge-co-text); border-color: var(--badge-co-border); }
+
+.links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  line-height: 1.4;
+}
+
+.links li + li { margin-top: 0.7rem; }
+
+.sources p {
+  margin: 0 0 0.2rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.sources .note {
+  margin-top: 0.65rem;
+  font-size: 0.875rem; /* 14px secondary qualifier */
+  color: var(--text-secondary);
+}
+
+.empty { color: var(--text-secondary); }
+
+.break .topic-title {
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+/* ---------- Prose sections ---------- */
+
+.prose-section {
+  margin-top: 3.5rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.prose-section h2 {
+  margin: 0 0 1.1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--orange);
+}
+
+.prose-section h3 {
+  margin: 2rem 0 0.9rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.prose-section p {
+  max-width: 62rem;
+  margin: 0 0 0.75rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+}
+
+.prose-section strong {
+  font-weight: 500;
+  color: var(--text);
+}
+
+.resource-list {
+  max-width: 62rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-list li + li { margin-top: 0.9rem; }
+
+.resource-desc {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Narrow screens ---------- */
+
+@media (max-width: 47.99rem) {
+  .site-header { padding-top: 2rem; }
+  .subtitle { font-size: 1.0625rem; margin-bottom: 1.25rem; }
+  .site-nav { padding: 0.75rem 0 1.25rem; }
+  .site-nav ul { gap: 0.25rem 1.5rem; }
+  .site-nav a { font-size: 1rem; }
+  #schedule { margin-top: 2.5rem; }
+  .prose-section { margin-top: 2.5rem; padding-top: 1.75rem; }
+  .schedule th,
+  .schedule td { padding: 1.125rem 0.875rem 1.375rem; }
+}
+
+@media print {
+  .site-nav, .skip-link { display: none; }
+  .table-wrap { overflow: visible; }
+  .schedule { min-width: 0; }
+}

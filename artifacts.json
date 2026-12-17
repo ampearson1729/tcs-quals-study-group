@@ -1,0 +1,121 @@
+{
+  "note": "Verified PDF mappings, reviewed against each file's title, creation date, and contents on 2026-12-16. Only entries with status 'verified' are rendered. role 'artifact' = group-produced notes/worksheets (Artifacts column); role 'source' = reference material (Source Material column / general resources). 'sessions' lists meeting numbers whose row links the file. 'general' lists the file under Source Material > General resources. 'quals_topics' also links it from the Quals Topics section. Optional 'page' adds #page=N; set it only after checking the page in a PDF viewer.",
+  "files": [
+    {
+      "filename": "Part-1.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        1
+      ],
+      "label": "Part 1 worksheet (PDF)",
+      "general": {
+        "label": "Part 1 worksheet, original Sep 25 version (PDF)",
+        "description": "Markov and Chebyshev, randFind, min cuts, “The Geometry of Quicksort,” Chernoff bounds, and optional coding problems."
+      },
+      "evidence": "Header 'TCS 101 Qualification Exam Prep, 2026-2027, Part 1'; created 2026-09-25, five days before session 1. Problems 1 (Markov/Chebyshev), 2 (randFind), 7 (The Geometry of Quicksort), and 8 (Chernoff/tail bounds) match the session 1 description."
+    },
+    {
+      "filename": "currWorksheet-10-8.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [],
+      "general": {
+        "label": "Part 1 worksheet, revised Oct 8 version (PDF)",
+        "description": "Revision of the Part 1 worksheet; keeps the probability, min-cut, and Quicksort problems and adds mergesort and Weighted-Majority problems."
+      },
+      "evidence": "Same 'TCS 101 ... Part 1' header as Part-1.pdf; created 2026-10-08. A revised version of the same worksheet (10 problems; adds '(Un)Mastering Merge Sort and More' and 'Mistakes Were Made'). Nothing in the file ties it to the Oct 7 meeting, so it is listed as a general resource only."
+    },
+    {
+      "filename": "Week 2.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        2
+      ],
+      "label": "Week 2 notes (PDF)",
+      "general": null,
+      "evidence": "Title 'Week 2'; agenda: Concentration Bounds, Randomized Quick Sort, Karger's Min Cut. Created 2026-10-07, the session 2 date. Matches 'Concentration and Karger's Algorithm'."
+    },
+    {
+      "filename": "RA Reading Group Week 4.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        4
+      ],
+      "label": "Week 4 notes (PDF)",
+      "general": null,
+      "evidence": "Title 'RA Reading Group Week 4: Maximum Matching in Bipartite Graphs'; a group summary of CSE 202 Lecture 1 notes plus Diestel ch. 2 (augmenting paths, bipartite matching algorithm, vertex cover, Hall's theorem). Created 2026-10-21, the session 4 date."
+    },
+    {
+      "filename": "(Lecture 2) Bipartite Matching, Menger's Theorem.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        4
+      ],
+      "label": "Menger’s theorem notes (PDF)",
+      "general": null,
+      "evidence": "Title '(Lecture 2) Bipartite Matching, Menger's Theorem'. Notes on trivially perfect graphs, Menger's theorem, edge-disjoint paths, and Kőnig's theorem via Menger, ending with a homework list. Same export format as the Week 4 notes and created six minutes after them on 2026-10-21, the session 4 date. Also relevant to session 7's Kőnig material, but placed by date and title."
+    },
+    {
+      "filename": "RA Reading Group Week 5.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        5
+      ],
+      "label": "Week 5 notes (PDF)",
+      "general": null,
+      "evidence": "Title 'RA Reading Group Week 5'; loop invariant review, stock market problem, and mergesort recurrence by induction. Created 2026-10-28, the session 5 date. Matches the session 5 description."
+    },
+    {
+      "filename": "Matching-Problems-11-11.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        7
+      ],
+      "label": "Matching problems (PDF)",
+      "general": null,
+      "evidence": "Problem set 'Kőnig's Theorem, Hall's Theorem, and Perfect Matchings'. Text says 'Today, in the first part of our November 11, 2026, meeting'. Created 2026-11-11."
+    },
+    {
+      "filename": "Qual Study Group Notes.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        7
+      ],
+      "label": "Kőnig & Hall notes (PDF)",
+      "general": null,
+      "evidence": "Scanned handwritten notes (no text layer, 4 pages, reviewed visually): vertex covers and surjective sets, a proof of Kőnig's theorem, Hall's theorem, the mutilated chessboard, and perfect matchings in d-regular bipartite graphs. Created 2026-11-11 and matches Stef's half of session 7. Despite the generic filename, it covers one session, not the whole series."
+    },
+    {
+      "filename": "Maximum Matchings.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        7
+      ],
+      "label": "Maximum matchings (PDF)",
+      "general": null,
+      "evidence": "Title 'Maximum Matchings'; Tutte's theorem, the Tutte–Berge formula, and Edmonds' blossom algorithm in general graphs. Created 2026-11-11. Matches Zoey's half of session 7. Not linked to session 4, which is bipartite-only."
+    },
+    {
+      "filename": "TCS Proficiency Exam (2026.11.03).pdf",
+      "role": "source",
+      "status": "verified",
+      "sessions": [],
+      "quals_topics": {
+        "label": "TCS proficiency exam guidelines and scope, Nov 3, 2026 (PDF)"
+      },
+      "general": {
+        "label": "TCS proficiency exam scope, Nov 3, 2026 (PDF)",
+        "description": "Exam format, prerequisites, and topic lists for all four areas."
+      },
+      "evidence": "Title 'TCS Proficiency Exam (Last update: Nov 3, 2026)'. Department exam guidelines and the topic lists for Computational complexity, Combinatorial optimization, Randomized algorithms, and Formal Methods. A group reference, not a session artifact."
+    }
+  ]
+}
