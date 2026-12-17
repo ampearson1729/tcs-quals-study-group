@@ -41,7 +41,7 @@ AREAS = {
 ROLES = {"artifact", "source"}
 STATUSES = {"verified", "needs_content_review", "unassigned"}  # only "verified" renders
 FIRST_NAME = re.compile(r"^[A-Z][a-z]+$")
-FORBIDDEN_PRESENTERS = {"Volunteers"}
+FORBIDDEN_PRESENTERS: set[str] = set()  # "Volunteers" allowed at the user's request (session 15)
 # encodeURIComponent leaves exactly these unescaped (plus alphanumerics).
 URI_COMPONENT_SAFE = "-_.!~*'()"
 

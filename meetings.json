@@ -234,8 +234,7 @@
       "number": 12,
       "date": "2027-01-15",
       "presenters": [
-        "Alex",
-        "Zoey"
+        "Alex"
       ],
       "title": "LP Duality and Min-Cost Flow",
       "labels": [
@@ -244,6 +243,61 @@
       ],
       "sources": [
         "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 13,
+      "date": "2027-01-22",
+      "presenters": [],
+      "title": "Randomized Algorithms Problem-Solving Session",
+      "labels": [
+        "RA · Problem solving"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 14,
+      "date": "2027-01-29",
+      "presenters": [
+        "Zoey"
+      ],
+      "title": "LP Rounding",
+      "labels": [
+        "RA · LP rounding"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 15,
+      "date": "2027-02-05",
+      "presenters": [
+        "Volunteers"
+      ],
+      "title": "Matchings, Flows, and LP Problem-Solving Session",
+      "labels": [
+        "CO · Graph matching",
+        "CO · Network flows and cuts",
+        "CO · Linear programming"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 16,
+      "date": "2027-02-12",
+      "presenters": [
+        "Zoey"
+      ],
+      "title": "Introduction to Semidefinite Programming",
+      "description": "Introduction to semidefinite programming via the Goemans–Williamson SDP relaxation and rounding for Max-Cut.",
+      "labels": [
+        "CO · Semidefinite programming"
+      ],
+      "sources": [
+        "6/1/21 · Goemans–Williamson Max-Cut"
       ],
       "source_notes": []
     }
