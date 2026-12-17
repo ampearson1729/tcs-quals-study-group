@@ -233,14 +233,17 @@
     {
       "number": 12,
       "date": "2027-01-15",
-      "presenters": [],
+      "presenters": [
+        "Alex",
+        "Zoey"
+      ],
       "title": "LP Duality and Min-Cost Flow",
       "labels": [
         "CO · Linear programming",
         "CO · Network flows and cuts"
       ],
       "sources": [
-        "4/13/21 & 4/15/21 · LP duality & min-cost flow"
+        "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
       ],
       "source_notes": []
     }
