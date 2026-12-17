@@ -302,6 +302,49 @@
         "6/1/21 · Goemans–Williamson Max-Cut"
       ],
       "source_notes": []
+    },
+    {
+      "number": 17,
+      "date": "2027-02-19",
+      "presenters": [],
+      "title": "Practice CO Exam",
+      "description": "Graph matching; network flows and cuts; linear programming; semidefinite programming; approximation algorithms.",
+      "labels": [
+        "CO · Graph matching",
+        "CO · Network flows and cuts",
+        "CO · Linear programming",
+        "CO · Semidefinite programming",
+        "CO · Approximation algorithms"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 18,
+      "date": "2027-02-26",
+      "presenters": [],
+      "title": "Concentration and Load Balancing",
+      "labels": [
+        "RA · Concentration and load balancing"
+      ],
+      "sources": [
+        "4/30/20 & 5/5/20"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 19,
+      "date": "2027-03-05",
+      "presenters": [
+        "Zoey",
+        "Alex"
+      ],
+      "title": "Random Walks on Expanders",
+      "labels": [
+        "RA · Random walks and expanders"
+      ],
+      "sources": [],
+      "source_notes": []
     }
   ]
 }
