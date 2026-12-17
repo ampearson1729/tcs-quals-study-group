@@ -182,23 +182,35 @@
         "CO · Network flows and cuts",
         "RA · Concentration inequalities"
       ],
-      "sources": [],
-      "source_notes": []
+      "sources": [
+        "3/30/21 & 4/1/21 · Bipartite matching & Hall’s theorem",
+        "4/6/21, 4/8/21 & 4/12/21 · Network flows",
+        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
+      ],
+      "source_notes": [
+        "CSE 202 (Spring 2021): 3/30 and 4/1 cover bipartite matching via augmenting paths and Hall’s theorem; 4/6, 4/8 and 4/12 cover maximum flow, Ford–Fulkerson, max-flow/min-cut and flow applications",
+        "Randomized algorithms (2020): 4/2, 4/7 and 4/28 develop Markov/Chebyshev bounds, exponential moments and Chernoff-type tail bounds used for concentration on graphs"
+      ]
     },
     {
       "number": 10,
       "date": "2027-01-06",
       "presenters": [
-        "Alex",
         "Zoey"
       ],
-      "title": "Chernoff Bounds and Packet Routing",
-      "description": "Chernoff bounds and their application to packet routing.",
+      "title": "Chernoff Bounds, Packet Routing, and Dimension Reduction",
+      "description": "Chernoff bounds and their application to packet routing; dimension reduction and the Johnson–Lindenstrauss lemma.",
       "labels": [
-        "RA · Concentration inequalities"
+        "RA · Concentration inequalities",
+        "RA · Dimension reduction"
       ],
-      "sources": [],
-      "source_notes": []
+      "sources": [
+        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds",
+        "4/23/20 · Johnson–Lindenstrauss lemma"
+      ],
+      "source_notes": [
+        "4/2, 4/7 and 4/28 build up to Chernoff bounds; 4/23 proves the Johnson–Lindenstrauss lemma via random projection"
+      ]
     },
     {
       "number": 11,
