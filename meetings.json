@@ -358,6 +358,30 @@
       ],
       "sources": [],
       "source_notes": []
+    },
+    {
+      "number": null,
+      "date": "2027-03-13",
+      "end_date": "2027-04-01",
+      "title": "Spring Break"
+    },
+    {
+      "number": 21,
+      "date": "2027-04-02",
+      "presenters": [],
+      "title": "Partial Mock Probability Exam",
+      "description": "Probability tools; concentration inequalities; basic algorithmic applications; importance sampling; concentration and load balancing; random walks and expanders; dimension reduction.",
+      "labels": [
+        "RA · Probability tools",
+        "RA · Concentration inequalities",
+        "RA · Basic algorithmic applications",
+        "RA · Importance sampling",
+        "RA · Concentration and load balancing",
+        "RA · Random walks and expanders",
+        "RA · Dimension reduction"
+      ],
+      "sources": [],
+      "source_notes": []
     }
   ]
 }
