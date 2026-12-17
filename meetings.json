@@ -204,7 +204,9 @@
     {
       "number": 11,
       "date": "2027-01-08",
-      "presenters": [],
+      "presenters": [
+        "Tim"
+      ],
       "title": "FPRAS (DNF Counting)",
       "description": "Fully polynomial randomized approximation schemes; the Karp–Luby algorithm for DNF counting.",
       "labels": [
