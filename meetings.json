@@ -249,7 +249,9 @@
     {
       "number": 13,
       "date": "2027-01-22",
-      "presenters": [],
+      "presenters": [
+        "Volunteers"
+      ],
       "title": "Randomized Algorithms Problem-Solving Session",
       "labels": [
         "RA · Problem solving"
