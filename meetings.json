@@ -382,6 +382,114 @@
       ],
       "sources": [],
       "source_notes": []
+    },
+    {
+      "number": 22,
+      "date": "2027-04-09",
+      "presenters": [],
+      "title": "Concentration and Load Balancing: Martingales",
+      "labels": [
+        "RA · Concentration and load balancing"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 23,
+      "date": "2027-04-16",
+      "presenters": [],
+      "title": "Concentration and Load Balancing: The Power of Two Choices",
+      "labels": [
+        "RA · Concentration and load balancing"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 24,
+      "date": "2027-04-23",
+      "presenters": [],
+      "title": "Streaming Algorithms",
+      "labels": [
+        "RA · Streaming algorithms"
+      ],
+      "sources": [
+        "5/14/20, 5/19/20 & 5/21/20"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 25,
+      "date": "2027-04-30",
+      "presenters": [
+        "Alex"
+      ],
+      "title": "The Experts Problem",
+      "labels": [
+        "Supplementary · Experts problem"
+      ],
+      "sources": [
+        "5/21/20, 5/26/20 & 5/28/20"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 26,
+      "date": "2027-05-07",
+      "presenters": [],
+      "title": "Yao’s Minimax Lemma",
+      "labels": [
+        "RA · Lower bounds methods"
+      ],
+      "sources": [
+        "6/2/20"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 27,
+      "date": "2027-05-14",
+      "presenters": [],
+      "title": "Lower Bounds Practice Session",
+      "labels": [
+        "RA · Lower bounds methods"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 28,
+      "date": "2027-05-21",
+      "presenters": [],
+      "title": "RA Full Mock Exam",
+      "labels": [
+        "RA · Mock exam"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 29,
+      "date": "2027-05-28",
+      "presenters": [],
+      "title": "Matroids and Submodular Functions",
+      "labels": [
+        "CO · Matroids, Submodular functions"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 30,
+      "date": "2027-06-04",
+      "presenters": [],
+      "title": "RA + CO Full Mock Exam",
+      "labels": [
+        "RA · Mock exam",
+        "CO · Mock exam"
+      ],
+      "sources": [],
+      "source_notes": []
     }
   ]
 }
