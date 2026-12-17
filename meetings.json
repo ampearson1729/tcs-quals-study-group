@@ -184,11 +184,11 @@
       ],
       "sources": [
         "3/30/21 & 4/1/21 · Bipartite matching & Hall’s theorem",
-        "4/6/21, 4/8/21 & 4/12/21 · Network flows",
+        "4/6/21 & 4/8/21 · Network flows",
         "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
       ],
       "source_notes": [
-        "CSE 202 (Spring 2021): 3/30 and 4/1 cover bipartite matching via augmenting paths and Hall’s theorem; 4/6, 4/8 and 4/12 cover maximum flow, Ford–Fulkerson, max-flow/min-cut and flow applications",
+        "CSE 202 (Spring 2021): 3/30 and 4/1 cover bipartite matching via augmenting paths and Hall’s theorem; 4/6 and 4/8 cover maximum flow, Ford–Fulkerson and max-flow/min-cut",
         "Randomized algorithms (2020): 4/2, 4/7 and 4/28 develop Markov/Chebyshev bounds, exponential moments and Chernoff-type tail bounds used for concentration on graphs"
       ]
     },
@@ -234,11 +234,14 @@
       "number": 12,
       "date": "2027-01-15",
       "presenters": [],
-      "title": "LPs Continued",
+      "title": "LP Duality and Min-Cost Flow",
       "labels": [
-        "CO · Linear programming"
+        "CO · Linear programming",
+        "CO · Network flows and cuts"
       ],
-      "sources": [],
+      "sources": [
+        "4/13/21 & 4/15/21 · LP duality & min-cost flow"
+      ],
       "source_notes": []
     }
   ]
