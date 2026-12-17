@@ -5,8 +5,8 @@
       "number": 1,
       "date": "2026-09-30",
       "presenters": [
-        "Alex",
         "Abhinav",
+        "Alex",
         "Vadim"
       ],
       "title": "Quicksort, randFind, and Tail Bounds",
@@ -29,9 +29,9 @@
       "date": "2026-10-07",
       "presenters": [
         "Alex",
+        "Stef",
         "Vadim",
-        "Zoey",
-        "Stef"
+        "Zoey"
       ],
       "title": "Concentration and Karger’s Algorithm",
       "description": "Chernoff–Hoeffding bounds; finishing “The Geometry of Quicksort” and its high-probability runtime bound; Karger’s contraction algorithm and min-cut problems.",
@@ -49,8 +49,8 @@
       "number": 3,
       "date": "2026-10-14",
       "presenters": [
-        "Alex",
-        "Abhinav"
+        "Abhinav",
+        "Alex"
       ],
       "title": "Quicksort, Quickselect, and Concentration",
       "description": "Analyses using geometric and Bernoulli random variables.",
@@ -70,9 +70,9 @@
       "number": 4,
       "date": "2026-10-21",
       "presenters": [
-        "Zoey",
+        "Alex",
         "Stef",
-        "Alex"
+        "Zoey"
       ],
       "title": "Bipartite Matching and Cantor–Bernstein–Schröder",
       "description": "Alternating paths and maximum matching in bipartite graphs; Cantor–Bernstein–Schröder theorem.",
@@ -90,8 +90,8 @@
       "number": 5,
       "date": "2026-10-28",
       "presenters": [
-        "Alex",
         "Abhinav",
+        "Alex",
         "Padmapriya"
       ],
       "title": "Mergesort, Recurrences, and Loop Invariants",
@@ -172,8 +172,8 @@
       "number": 9,
       "date": "2027-01-04",
       "presenters": [
-        "Stef",
-        "Alex"
+        "Alex",
+        "Stef"
       ],
       "title": "Matching and Flow Problems and Concentration with Graphs",
       "description": "Matching and flow problems; concentration inequalities applied to graphs.",
@@ -336,8 +336,8 @@
       "number": 19,
       "date": "2027-03-05",
       "presenters": [
-        "Zoey",
-        "Alex"
+        "Alex",
+        "Zoey"
       ],
       "title": "Random Walks on Expanders",
       "labels": [

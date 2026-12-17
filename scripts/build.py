@@ -239,7 +239,7 @@ def render_session(m: dict, files: list[dict]) -> str:
 
     if m.get("presenters"):
         rows.append(f'{c}<td class="presenters">')
-        rows.append(f'{d}<ul class="names">' + "".join(f"<li>{esc(p)}</li>" for p in m["presenters"]) + "</ul>")
+        rows.append(f'{d}<ul class="names">' + "".join(f"<li>{esc(p)}</li>" for p in sorted(m["presenters"])) + "</ul>")
         rows.append(f"{c}</td>")
     else:
         rows.append(f'{c}<td class="presenters empty">Not specified</td>')
