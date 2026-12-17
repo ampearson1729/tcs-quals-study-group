@@ -444,7 +444,7 @@ def main() -> int:
         print(f"error: {e}", file=sys.stderr)
     linked_files = sum(1 for a in files if a.get("sessions") or a.get("general") or a.get("quals_topics"))
     print(
-        f"{len(numbers)} sessions · {linked_files} PDFs linked · "
+        f"{len(numbers)} sessions · {linked_files} files linked · "
         f"{stats['pdf']} PDF hrefs, {stats['local'] - stats['pdf']} other local, "
         f"{stats['anchor']} in-page, {stats['external']} external · {len(errors)} problems"
     )

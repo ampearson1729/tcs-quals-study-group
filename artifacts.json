@@ -116,6 +116,39 @@
         "description": "Exam format, prerequisites, and topic lists for all four areas."
       },
       "evidence": "Title 'TCS Proficiency Exam (Last update: Nov 3, 2026)'. Department exam guidelines and the topic lists for Computational complexity, Combinatorial optimization, Randomized algorithms, and Formal Methods. A group reference, not a session artifact."
+    },
+    {
+      "filename": "12-2-Problems-for-Stef.pdf",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        9
+      ],
+      "label": "Problems for Stef (PDF)",
+      "general": null,
+      "evidence": "Problem set on max flow, bipartite matching/König, and LP faces. The text names the Nov 18 meeting (#8), but the user placed it at #9 (2026-12-16)."
+    },
+    {
+      "filename": "Image from iOS (2).jpg",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        6
+      ],
+      "label": "Whiteboard photo (JPG)",
+      "general": null,
+      "evidence": "Whiteboard on stable matchings (TMA, male-optimal matchings). Placed at #6 by the user. Resized; metadata stripped."
+    },
+    {
+      "filename": "PXL_20261007_213957907.jpg",
+      "role": "artifact",
+      "status": "verified",
+      "sessions": [
+        3
+      ],
+      "label": "Whiteboard photo (JPG)",
+      "general": null,
+      "evidence": "Taken 2026-10-07; agenda covers randFind revisited, concentration, Karger. The user placed it at #3 (2026-12-16). Resized; metadata stripped."
     }
   ]
 }
