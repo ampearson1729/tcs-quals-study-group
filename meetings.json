@@ -307,7 +307,7 @@
       "number": 17,
       "date": "2027-02-19",
       "presenters": [],
-      "title": "Practice CO Exam",
+      "title": "Partial Mock CO Exam",
       "description": "Graph matching; network flows and cuts; linear programming; semidefinite programming; approximation algorithms.",
       "labels": [
         "CO · Graph matching",
@@ -369,7 +369,7 @@
       "number": 21,
       "date": "2027-04-02",
       "presenters": [],
-      "title": "Partial Mock Probability Exam",
+      "title": "Partial Mock RA Exam",
       "description": "Probability tools; concentration inequalities; basic algorithmic applications; importance sampling; concentration and load balancing; random walks and expanders; dimension reduction.",
       "labels": [
         "RA · Probability tools",
