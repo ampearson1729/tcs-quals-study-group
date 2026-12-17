@@ -4,82 +4,163 @@
     {
       "number": 1,
       "date": "2026-09-30",
-      "presenters": ["Alex", "Abhinav", "Vadim"],
+      "presenters": [
+        "Alex",
+        "Abhinav",
+        "Vadim"
+      ],
       "title": "Quicksort, randFind, and Tail Bounds",
       "description": "Markov’s and Chebyshev’s inequalities; randFind and its expected runtime; “The Geometry of Quicksort,” exponential moments, and tail bounds.",
-      "labels": ["RA · Probability tools", "RA · Concentration inequalities", "RA · Basic algorithmic applications"],
-      "sources": ["3/31/20 & 4/7/20 · Quicksort", "4/28/20 · Exponential moments & tail bounds"],
-      "source_notes": ["randFind and remaining topics: supplementary"]
+      "labels": [
+        "RA · Probability tools",
+        "RA · Concentration inequalities",
+        "RA · Basic algorithmic applications"
+      ],
+      "sources": [
+        "3/31/20 & 4/7/20 · Quicksort",
+        "4/28/20 · Exponential moments & tail bounds"
+      ],
+      "source_notes": [
+        "randFind and remaining topics: supplementary"
+      ]
     },
     {
       "number": 2,
       "date": "2026-10-07",
-      "presenters": ["Alex", "Vadim", "Zoey", "Stef"],
+      "presenters": [
+        "Alex",
+        "Vadim",
+        "Zoey",
+        "Stef"
+      ],
       "title": "Concentration and Karger’s Algorithm",
       "description": "Chernoff–Hoeffding bounds; finishing “The Geometry of Quicksort” and its high-probability runtime bound; Karger’s contraction algorithm and min-cut problems.",
-      "labels": ["RA · Concentration inequalities", "RA · Basic algorithmic applications"],
-      "sources": ["3/31/20 · Karger", "4/2/20, 4/7/20 & 4/28/20 · Concentration & Quicksort"],
+      "labels": [
+        "RA · Concentration inequalities",
+        "RA · Basic algorithmic applications"
+      ],
+      "sources": [
+        "3/31/20 · Karger",
+        "4/2/20, 4/7/20 & 4/28/20 · Concentration & Quicksort"
+      ],
       "source_notes": []
     },
     {
       "number": 3,
       "date": "2026-10-14",
-      "presenters": ["Alex", "Abhinav"],
+      "presenters": [
+        "Alex",
+        "Abhinav"
+      ],
       "title": "Quicksort, Quickselect, and Concentration",
       "description": "Analyses using geometric and Bernoulli random variables.",
-      "labels": ["RA · Probability tools", "RA · Concentration inequalities", "RA · Basic algorithmic applications"],
-      "sources": ["3/31/20 & 4/7/20"],
-      "source_notes": ["Quickselect: supplementary"]
+      "labels": [
+        "RA · Probability tools",
+        "RA · Concentration inequalities",
+        "RA · Basic algorithmic applications"
+      ],
+      "sources": [
+        "3/31/20 & 4/7/20"
+      ],
+      "source_notes": [
+        "Quickselect: supplementary"
+      ]
     },
     {
       "number": 4,
       "date": "2026-10-21",
-      "presenters": ["Zoey", "Stef", "Alex"],
+      "presenters": [
+        "Zoey",
+        "Stef",
+        "Alex"
+      ],
       "title": "Bipartite Matching and Cantor–Bernstein–Schröder",
       "description": "Alternating paths and maximum matching in bipartite graphs; Cantor–Bernstein–Schröder theorem.",
-      "labels": ["CO · Graph matching"],
-      "sources": ["3/30/21 · Bipartite matching"],
-      "source_notes": ["Cantor–Bernstein–Schröder: supplementary"]
+      "labels": [
+        "CO · Graph matching"
+      ],
+      "sources": [
+        "3/30/21 · Bipartite matching"
+      ],
+      "source_notes": [
+        "Cantor–Bernstein–Schröder: supplementary"
+      ]
     },
     {
       "number": 5,
       "date": "2026-10-28",
-      "presenters": ["Alex", "Abhinav", "Padmapriya"],
+      "presenters": [
+        "Alex",
+        "Abhinav",
+        "Padmapriya"
+      ],
       "title": "Mergesort, Recurrences, and Loop Invariants",
       "description": "Mergesort recurrence and correctness; Master Theorem; stock market problem.",
-      "labels": ["Prerequisite / supplementary"],
-      "sources": ["Supplementary"],
-      "source_notes": ["Background algorithms and proof techniques; no direct listed exam topic"]
+      "labels": [
+        "Prerequisite / supplementary"
+      ],
+      "sources": [
+        "Supplementary"
+      ],
+      "source_notes": [
+        "Background algorithms and proof techniques; no direct listed exam topic"
+      ]
     },
     {
       "number": 6,
       "date": "2026-11-04",
-      "presenters": ["Alex"],
+      "presenters": [
+        "Alex"
+      ],
       "title": "Stable Matchings",
       "description": "Correctness proof, related problems, male vs. female pessimal outcomes, and a loop invariant.",
-      "labels": ["Supplementary · Matching"],
-      "sources": ["Supplementary"],
-      "source_notes": ["Stable matching is not explicitly listed in the exam scope"]
+      "labels": [
+        "Supplementary · Matching"
+      ],
+      "sources": [
+        "Supplementary"
+      ],
+      "source_notes": [
+        "Stable matching is not explicitly listed in the exam scope"
+      ]
     },
     {
       "number": 7,
       "date": "2026-11-11",
-      "presenters": ["Stef", "Zoey"],
+      "presenters": [
+        "Stef",
+        "Zoey"
+      ],
       "title": "Matching Problems and General Matchings",
       "description": "Stef: perfect matchings, Kőnig’s theorem, and Hall’s marriage theorem. Zoey: Edmonds’ blossom algorithm.",
-      "labels": ["CO · Graph matching"],
-      "sources": ["3/30/21 & 4/1/21"],
-      "source_notes": ["Hall’s theorem supports the matching material; not separately listed"]
+      "labels": [
+        "CO · Graph matching"
+      ],
+      "sources": [
+        "3/30/21 & 4/1/21"
+      ],
+      "source_notes": [
+        "Hall’s theorem supports the matching material; not separately listed"
+      ]
     },
     {
       "number": 8,
       "date": "2026-11-18",
-      "presenters": ["Vadim"],
+      "presenters": [
+        "Vadim"
+      ],
       "title": "Matching Theorems, Maximum Flow, and Introduction to LPs",
       "description": "Maximum flow; Ford–Fulkerson algorithm; introduction to linear programming and its connection to maximum flow.",
-      "labels": ["CO · Network flows and cuts", "CO · Linear programming"],
-      "sources": ["4/6/21 & 4/8/21"],
-      "source_notes": ["Exam scope also specifies Edmonds–Karp; this session lists Ford–Fulkerson"]
+      "labels": [
+        "CO · Network flows and cuts",
+        "CO · Linear programming"
+      ],
+      "sources": [
+        "4/6/21 & 4/8/21"
+      ],
+      "source_notes": [
+        "Exam scope also specifies Edmonds–Karp; this session lists Ford–Fulkerson"
+      ]
     },
     {
       "number": null,
@@ -90,20 +171,33 @@
     {
       "number": 9,
       "date": "2027-01-04",
-      "presenters": ["Stef", "Alex"],
+      "presenters": [
+        "Stef",
+        "Alex"
+      ],
       "title": "Matching and Flow Problems and Concentration with Graphs",
       "description": "Matching and flow problems; concentration inequalities applied to graphs.",
-      "labels": ["CO · Graph matching", "CO · Network flows and cuts", "RA · Concentration inequalities"],
+      "labels": [
+        "CO · Graph matching",
+        "CO · Network flows and cuts",
+        "RA · Concentration inequalities"
+      ],
       "sources": [],
       "source_notes": []
     },
     {
       "number": 10,
       "date": "2027-01-06",
-      "presenters": ["Alex", "Zoey"],
-      "title": "Approximations and LPs",
-      "description": "Approximation algorithms and linear programming.",
-      "labels": ["CO · Approximation algorithms", "CO · Linear programming"],
+      "presenters": [
+        "Alex",
+        "Zoey"
+      ],
+      "title": "K-Means, Chernoff Bounds, and Packet Routing",
+      "description": "Introduction to k-means; Chernoff bounds and their application to packet routing.",
+      "labels": [
+        "Supplementary · K-means",
+        "RA · Concentration inequalities"
+      ],
       "sources": [],
       "source_notes": []
     },
@@ -113,17 +207,22 @@
       "presenters": [],
       "title": "FPRAS (DNF Counting)",
       "description": "Fully polynomial randomized approximation schemes; the Karp–Luby algorithm for DNF counting.",
-      "labels": ["RA · Importance sampling"],
-      "sources": ["4/9/20 & 4/14/20 · Karp–Luby"],
+      "labels": [
+        "RA · Importance sampling"
+      ],
+      "sources": [
+        "4/9/20 & 4/14/20 · Karp–Luby"
+      ],
       "source_notes": []
     },
     {
       "number": 12,
       "date": "2027-01-15",
       "presenters": [],
-      "title": "Rounding LPs and Problem Solving",
-      "description": "Randomized rounding of linear programs and related problem solving.",
-      "labels": ["RA · Randomized rounding"],
+      "title": "LPs Continued",
+      "labels": [
+        "CO · Linear programming"
+      ],
       "sources": [],
       "source_notes": []
     }
