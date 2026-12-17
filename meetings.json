@@ -192,10 +192,9 @@
         "Alex",
         "Zoey"
       ],
-      "title": "K-Means, Chernoff Bounds, and Packet Routing",
-      "description": "Introduction to k-means; Chernoff bounds and their application to packet routing.",
+      "title": "Chernoff Bounds and Packet Routing",
+      "description": "Chernoff bounds and their application to packet routing.",
       "labels": [
-        "Supplementary · K-means",
         "RA · Concentration inequalities"
       ],
       "sources": [],
@@ -205,11 +204,13 @@
       "number": 11,
       "date": "2027-01-08",
       "presenters": [
+        "Alex",
         "Tim"
       ],
-      "title": "FPRAS (DNF Counting)",
-      "description": "Fully polynomial randomized approximation schemes; the Karp–Luby algorithm for DNF counting.",
+      "title": "Introduction to Approximation via K-Means; FPRAS (DNF Counting)",
+      "description": "Introduction to approximation algorithms via k-means clustering; fully polynomial randomized approximation schemes and the Karp–Luby algorithm for DNF counting.",
       "labels": [
+        "Supplementary · K-means",
         "RA · Importance sampling"
       ],
       "sources": [
