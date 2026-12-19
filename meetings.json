@@ -473,7 +473,9 @@
     {
       "number": 29,
       "date": "2027-05-28",
-      "presenters": [],
+      "presenters": [
+        "Zoey"
+      ],
       "title": "Matroids and Submodular Functions",
       "labels": [
         "CO · Matroids, Submodular functions"
