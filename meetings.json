@@ -198,18 +198,16 @@
       "presenters": [
         "Zoey"
       ],
-      "title": "Chernoff Bounds, Packet Routing, and Dimension Reduction",
-      "description": "Chernoff bounds and their application to packet routing; dimension reduction and the Johnson–Lindenstrauss lemma.",
+      "title": "Chernoff Bounds and Packet Routing",
+      "description": "Chernoff bounds and their application to packet routing.",
       "labels": [
-        "RA · Concentration inequalities",
-        "RA · Dimension reduction"
+        "RA · Concentration inequalities"
       ],
       "sources": [
-        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds",
-        "4/23/20 · Johnson–Lindenstrauss lemma"
+        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
       ],
       "source_notes": [
-        "4/2, 4/7 and 4/28 build up to Chernoff bounds; 4/23 proves the Johnson–Lindenstrauss lemma via random projection"
+        "4/2, 4/7 and 4/28 build up to Chernoff bounds"
       ]
     },
     {
@@ -323,12 +321,12 @@
       "number": 18,
       "date": "2027-02-26",
       "presenters": [],
-      "title": "Concentration and Load Balancing",
+      "title": "Dimension Reduction and the Johnson–Lindenstrauss Lemma",
       "labels": [
-        "RA · Concentration and load balancing"
+        "RA · Dimension reduction"
       ],
       "sources": [
-        "4/30/20 & 5/5/20"
+        "4/23/20 · Johnson–Lindenstrauss lemma"
       ],
       "source_notes": []
     },
@@ -387,18 +385,20 @@
       "number": 22,
       "date": "2027-04-09",
       "presenters": [],
-      "title": "Concentration and Load Balancing: Martingales",
+      "title": "Concentration and Load Balancing",
       "labels": [
         "RA · Concentration and load balancing"
       ],
-      "sources": [],
+      "sources": [
+        "4/30/20 & 5/5/20"
+      ],
       "source_notes": []
     },
     {
       "number": 23,
       "date": "2027-04-16",
       "presenters": [],
-      "title": "Concentration and Load Balancing: The Power of Two Choices",
+      "title": "Concentration and Load Balancing: Martingales",
       "labels": [
         "RA · Concentration and load balancing"
       ],
@@ -408,6 +408,17 @@
     {
       "number": 24,
       "date": "2027-04-23",
+      "presenters": [],
+      "title": "Concentration and Load Balancing: The Power of Two Choices",
+      "labels": [
+        "RA · Concentration and load balancing"
+      ],
+      "sources": [],
+      "source_notes": []
+    },
+    {
+      "number": 25,
+      "date": "2027-04-30",
       "presenters": [],
       "title": "Streaming Algorithms",
       "labels": [
@@ -419,8 +430,8 @@
       "source_notes": []
     },
     {
-      "number": 25,
-      "date": "2027-04-30",
+      "number": 26,
+      "date": "2027-05-07",
       "presenters": [
         "Alex"
       ],
@@ -434,8 +445,8 @@
       "source_notes": []
     },
     {
-      "number": 26,
-      "date": "2027-05-07",
+      "number": 27,
+      "date": "2027-05-14",
       "presenters": [],
       "title": "Yao’s Minimax Lemma",
       "labels": [
@@ -444,17 +455,6 @@
       "sources": [
         "6/2/20"
       ],
-      "source_notes": []
-    },
-    {
-      "number": 27,
-      "date": "2027-05-14",
-      "presenters": [],
-      "title": "Lower Bounds Practice Session",
-      "labels": [
-        "RA · Lower bounds methods"
-      ],
-      "sources": [],
       "source_notes": []
     },
     {
