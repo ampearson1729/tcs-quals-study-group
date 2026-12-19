@@ -320,7 +320,9 @@
     {
       "number": 18,
       "date": "2027-02-26",
-      "presenters": [],
+      "presenters": [
+        "Zoey"
+      ],
       "title": "Dimension Reduction and the Johnson–Lindenstrauss Lemma",
       "labels": [
         "RA · Dimension reduction"
@@ -385,7 +387,7 @@
       "number": 22,
       "date": "2027-04-09",
       "presenters": [],
-      "title": "Concentration and Load Balancing",
+      "title": "Concentration and Load Balancing: Balls, Bins, and Poissonization",
       "labels": [
         "RA · Concentration and load balancing"
       ],
