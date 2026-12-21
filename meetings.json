@@ -274,15 +274,15 @@
       "number": 15,
       "date": "2027-02-05",
       "presenters": [
-        "Volunteers"
+        "Alex"
       ],
-      "title": "Matchings, Flows, and LP Problem-Solving Session",
+      "title": "Solving LPs",
       "labels": [
-        "CO · Graph matching",
-        "CO · Network flows and cuts",
         "CO · Linear programming"
       ],
-      "sources": [],
+      "sources": [
+        "5/4/21 · Solving LPs"
+      ],
       "source_notes": []
     },
     {
