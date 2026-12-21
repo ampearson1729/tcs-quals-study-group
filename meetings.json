@@ -320,7 +320,9 @@
     {
       "number": 18,
       "date": "2027-02-26",
-      "presenters": [],
+      "presenters": [
+        "Alex"
+      ],
       "title": "Separation Oracles and Electrical Flows",
       "description": "The concept of separation oracles; a discussion of electrical flows.",
       "labels": [
