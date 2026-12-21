@@ -228,14 +228,16 @@
     {
       "number": 12,
       "date": "2027-01-15",
-      "presenters": [],
-      "title": "The Hungarian Algorithm",
-      "description": "The Hungarian algorithm for minimum-weight perfect bipartite matching.",
+      "presenters": [
+        "Zoey"
+      ],
+      "title": "LP Duality and Min-Cost Flow",
       "labels": [
-        "CO · Graph matching"
+        "CO · Linear programming",
+        "CO · Network flows and cuts"
       ],
       "sources": [
-        "4/29/21 · Hungarian algorithm"
+        "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
       ],
       "source_notes": []
     },
@@ -245,13 +247,13 @@
       "presenters": [
         "Alex"
       ],
-      "title": "LP Duality and Min-Cost Flow",
+      "title": "The Hungarian Algorithm",
+      "description": "The Hungarian algorithm for minimum-weight perfect bipartite matching.",
       "labels": [
-        "CO · Linear programming",
-        "CO · Network flows and cuts"
+        "CO · Graph matching"
       ],
       "sources": [
-        "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
+        "4/29/21 · Hungarian algorithm"
       ],
       "source_notes": []
     },
