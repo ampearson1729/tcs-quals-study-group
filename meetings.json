@@ -276,7 +276,7 @@
       "presenters": [
         "Alex"
       ],
-      "title": "Solving LPs",
+      "title": "Solving LPs: The Simplex Method and the Ellipsoid Algorithm",
       "labels": [
         "CO · Linear programming"
       ],
@@ -321,11 +321,15 @@
       "number": 18,
       "date": "2027-02-26",
       "presenters": [],
-      "title": "To Be Determined",
+      "title": "Separation Oracles and Electrical Flows",
+      "description": "The concept of separation oracles; a discussion of electrical flows.",
       "labels": [
-        "Supplementary · To be determined"
+        "CO · Linear programming",
+        "CO · Spectral graph methods"
       ],
-      "sources": [],
+      "sources": [
+        "5/6/21 · Separation oracles & electrical flows"
+      ],
       "source_notes": []
     },
     {
