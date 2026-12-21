@@ -198,17 +198,14 @@
       "presenters": [
         "Zoey"
       ],
-      "title": "Chernoff Bounds and Packet Routing",
-      "description": "Chernoff bounds and their application to packet routing.",
+      "title": "Dimension Reduction and the Johnson–Lindenstrauss Lemma",
       "labels": [
-        "RA · Concentration inequalities"
+        "RA · Dimension reduction"
       ],
       "sources": [
-        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
+        "4/23/20 · Johnson–Lindenstrauss lemma"
       ],
-      "source_notes": [
-        "4/2, 4/7 and 4/28 build up to Chernoff bounds"
-      ]
+      "source_notes": []
     },
     {
       "number": 11,
@@ -231,6 +228,20 @@
     {
       "number": 12,
       "date": "2027-01-15",
+      "presenters": [],
+      "title": "The Hungarian Algorithm",
+      "description": "The Hungarian algorithm for minimum-weight perfect bipartite matching.",
+      "labels": [
+        "CO · Graph matching"
+      ],
+      "sources": [
+        "4/29/21 · Hungarian algorithm"
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 13,
+      "date": "2027-01-22",
       "presenters": [
         "Alex"
       ],
@@ -242,19 +253,6 @@
       "sources": [
         "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
       ],
-      "source_notes": []
-    },
-    {
-      "number": 13,
-      "date": "2027-01-22",
-      "presenters": [
-        "Volunteers"
-      ],
-      "title": "Randomized Algorithms Problem-Solving Session",
-      "labels": [
-        "RA · Problem solving"
-      ],
-      "sources": [],
       "source_notes": []
     },
     {
@@ -320,16 +318,12 @@
     {
       "number": 18,
       "date": "2027-02-26",
-      "presenters": [
-        "Zoey"
-      ],
-      "title": "Dimension Reduction and the Johnson–Lindenstrauss Lemma",
+      "presenters": [],
+      "title": "To Be Determined",
       "labels": [
-        "RA · Dimension reduction"
+        "Supplementary · To be determined"
       ],
-      "sources": [
-        "4/23/20 · Johnson–Lindenstrauss lemma"
-      ],
+      "sources": [],
       "source_notes": []
     },
     {
