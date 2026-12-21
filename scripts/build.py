@@ -137,6 +137,12 @@ def load_meetings() -> list[dict]:
             for key in ("labels", "sources", "source_notes", "presenters"):
                 if not isinstance(m.get(key, []), list):
                     raise BuildError(f"{where}: {key} must be a list")
+            for src in m.get("sources", []):
+                if isinstance(src, dict):
+                    if not (src.get("text") and str(src.get("href", "")).startswith("https://")):
+                        raise BuildError(f"{where}: a linked source needs text and an https href")
+                elif not isinstance(src, str):
+                    raise BuildError(f"{where}: each source must be text or {{text, href}}")
             if not m.get("labels"):
                 raise BuildError(f"{where}: needs at least one subject label")
         if previous_end and m["_date"] <= previous_end:
@@ -267,7 +273,11 @@ def render_session(m: dict, files: list[dict]) -> str:
     notes = m.get("source_notes", [])
     if not (lines or notes or sources):
         rows.append(f"{d}<p>Not specified</p>")
-    rows += [f"{d}<p>{esc(x)}</p>" for x in lines]
+    for x in lines:
+        if isinstance(x, dict):  # external citation, e.g. a textbook chapter
+            rows.append(f'{d}<p><a href="{esc_attr(x["href"])}" target="_blank" rel="noopener">{esc(x["text"])}</a></p>')
+        else:
+            rows.append(f"{d}<p>{esc(x)}</p>")
     if sources:
         rows += links_list(sources, d)
     rows += [f'{d}<p class="note">{esc(x)}</p>' for x in notes]

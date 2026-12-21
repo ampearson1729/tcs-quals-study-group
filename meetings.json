@@ -203,7 +203,11 @@
         "RA · Dimension reduction"
       ],
       "sources": [
-        "4/23/20 · Johnson–Lindenstrauss lemma"
+        "4/23/20 · Johnson–Lindenstrauss lemma",
+        {
+          "text": "Matoušek, Lectures on Discrete Geometry (2002), Ch. 15",
+          "href": "https://doi.org/10.1007/978-1-4613-0039-7"
+        }
       ],
       "source_notes": []
     },
