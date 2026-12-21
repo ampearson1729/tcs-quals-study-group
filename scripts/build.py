@@ -199,6 +199,43 @@ def load_artifacts(session_numbers: set[int]) -> tuple[list[dict], list[str]]:
 
 # -------------------------------------------------------------- rendering
 
+LECTURE_DATE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{2,4})\b")
+
+
+def load_lectures() -> dict:
+    path = ROOT / "lectures.json"
+    if not path.exists():
+        return {}
+    lectures = json.loads(path.read_text(encoding="utf-8"))["lectures"]
+    for key, entry in lectures.items():
+        if not str(entry.get("href", "")).startswith("https://"):
+            raise BuildError(f"lectures.json {key}: href must be an absolute https URL")
+    return lectures
+
+
+LECTURES: dict = {}
+
+
+def lecture_key(match) -> str:
+    month, day, year = match.groups()
+    return f"{int(month)}/{int(day)}/{year[-2:]}"
+
+
+def link_lecture_dates(text: str) -> str:
+    """Escape a source line, turning each lecture date into a link to its notes."""
+    out, pos = [], 0
+    for match in LECTURE_DATE.finditer(text):
+        entry = LECTURES.get(lecture_key(match))
+        if not entry:
+            continue
+        out.append(esc(text[pos:match.start()]))
+        title = f'{entry["course"]}: {entry["topic"]} ({entry["kind"]})'
+        out.append(f'<a href="{esc_attr(entry["href"])}" target="_blank" rel="noopener" title="{esc_attr(title)}">{esc(match.group(0))}</a>')
+        pos = match.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
+
+
 def link(entry: dict, label: str) -> str:
     # Files open in a new tab; noopener keeps the new tab from controlling this one.
     return f'<a href="{esc_attr(pdf_href(entry))}" target="_blank" rel="noopener">{esc(label)}</a>'
@@ -277,7 +314,7 @@ def render_session(m: dict, files: list[dict]) -> str:
         if isinstance(x, dict):  # external citation, e.g. a textbook chapter
             rows.append(f'{d}<p><a href="{esc_attr(x["href"])}" target="_blank" rel="noopener">{esc(x["text"])}</a></p>')
         else:
-            rows.append(f"{d}<p>{esc(x)}</p>")
+            rows.append(f"{d}<p>{link_lecture_dates(x)}</p>")
     if sources:
         rows += links_list(sources, d)
     rows += [f'{d}<p class="note">{esc(x)}</p>' for x in notes]
@@ -431,6 +468,13 @@ def main() -> int:
         meetings = load_meetings()
         numbers = {m["number"] for m in meetings if m["number"] is not None}
         files, warnings = load_artifacts(numbers)
+        LECTURES.update(load_lectures())
+        for m in meetings:
+            for src in m.get("sources", []):
+                if isinstance(src, str):
+                    for match in LECTURE_DATE.finditer(src):
+                        if lecture_key(match) not in LECTURES:
+                            warnings.append(f"session {m['number']}: no notes link for lecture {match.group(0)}")
         current = INDEX.read_text(encoding="utf-8")
         rebuilt = apply_regions(current, render_regions(meetings, files))
     except BuildError as exc:

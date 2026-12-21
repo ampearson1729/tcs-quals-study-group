@@ -1,0 +1,233 @@
+{
+  "note": "Sesh's lecture notes, keyed by lecture date (m/d/yy). Dates written in a session's sources link here. CSE 202 (2021) uses the typed LaTeX notes where posted; CSE 290A (2020) uses the handwritten lecture notes. Source: each course's schedule.html.",
+  "lectures": {
+    "3/30/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Maximum matching in bipartite graphs, alternating paths, Konig's theorem",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec1-bipartite-matching.pdf"
+    },
+    "4/1/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Edmond's blossom algorithm for finding perfect matchings",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec2-blossom.pdf"
+    },
+    "4/6/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Max flow, the Edmonds-Karp algorithm",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec3-flow.pdf"
+    },
+    "4/8/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Introduction to linear programming",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec4-lp.pdf"
+    },
+    "4/13/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "LP duality",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec5-duality.pdf"
+    },
+    "4/15/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Proof of the max-flow-mincut theorem, introduction to min cost flow",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec6-mincostflow.pdf"
+    },
+    "4/20/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Deeper look into min cost flow, discussion of primal dual algorithms",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec7-mincostflow-primaldual.pdf"
+    },
+    "4/22/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Primal dual algorithms for mincost flow, and Successive-Scaling",
+      "kind": "handwritten lecture notes (no LaTeX notes posted)",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec8.pdf"
+    },
+    "4/27/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Class cancelled",
+      "kind": "handwritten lecture notes (no LaTeX notes posted)",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec9.pdf"
+    },
+    "4/29/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "The Hungarian algorithms for min weight perfect bipartite matching",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec9-hungarian.pdf"
+    },
+    "5/4/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Solving LPs: the simplex method and the ellipsoid algorithm",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec10-simplex.pdf"
+    },
+    "5/6/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "The concept of separation oracles, a discussion of electrical flow",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec11-ellipsoid.pdf"
+    },
+    "5/11/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Integrality of polytopes, Totally Unimodular matrices",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec12-tu-integrality.pdf"
+    },
+    "5/13/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Rounding of LPs, integrality gaps, a demonstration of these concepts for min vertex cover and set cover",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec13-randomizedrounding.pdf"
+    },
+    "5/18/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Introduction to multiway cut, 2-approximation from isolating cuts and LPs",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec14-multiwaycut.pdf"
+    },
+    "5/20/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "The CKR relaxation and a 3/2-approximation for multiway cut",
+      "kind": "handwritten lecture notes (no LaTeX notes posted)",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec15.pdf"
+    },
+    "5/25/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "The conductance of a graph, the (normalized) Laplacian, and the spectral gap",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec16-conductance.pdf"
+    },
+    "5/27/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Proof of the Cheeger inequality",
+      "kind": "typed LaTeX notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec17-cheeger-inequality.pdf"
+    },
+    "6/1/21": {
+      "course": "CSE 202 (Spring 2021)",
+      "topic": "Maxcut and the Goemans-Williamson SDP relaxation",
+      "kind": "handwritten lecture notes (no LaTeX notes posted)",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2021/CSE202/Slides/lec18.pdf"
+    },
+    "3/31/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Linearity of expectation, Randomized quicksort, Karger's mincut",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec1-rqsort-karger.pdf"
+    },
+    "4/2/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "The Hoeffding bound, implications for population estimation and binomial parameter estimation",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec2-hoeffding.pdf"
+    },
+    "4/7/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Chernoff bound to Poisson tails, high probability bounds for Randomized quicksort, the median estimation",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec3-chernoff.pdf"
+    },
+    "4/9/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Importance sampling: Karp-Luby",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec4-karp-luby.pdf"
+    },
+    "4/14/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Importance sampling: geometric random variables, improved Karp-Luby",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec5-improved-klm.pdf"
+    },
+    "4/16/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "More importance sampling: Cohen-Lewis approximate matrix multiplication, a discussion of generating samples from a distribution",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec6-cohen-lewis.pdf"
+    },
+    "4/21/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "A showcase of techniques: Estimating the average degree of a graph through random sampling",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec7-walker-alias.pdf"
+    },
+    "4/23/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Dimension reduction and the Johnson-Lindenstrauss lemma",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec8-johnson-lindenstrauss.pdf"
+    },
+    "4/28/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Understanding the upper tail: moment generating functions, a proof of the Chernoff bound",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec9-proof-chernoff-upper.pdf"
+    },
+    "4/30/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Balls and bins",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec10-balls-and-bins.pdf"
+    },
+    "5/5/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "The Poisson approximation and Poissonization",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec11-poisson.pdf"
+    },
+    "5/7/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Introduction to distribution testing",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec12-distribution-testing.pdf"
+    },
+    "5/12/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Uniformity testing",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec13-uniformity-testing.pdf"
+    },
+    "5/14/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Introduction to streaming algorithms, counting distinct elements",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec14-streaming-distinct.pdf"
+    },
+    "5/19/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "The BJKST algorithm for distinct elements, heavy hitters, and reservoir sampling",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec15-distinct-elements-reservoir.pdf"
+    },
+    "5/21/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "The Count-Min sketch, estimating frequency moments, and AMS second-moment sketch",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec16-count-min-ams.pdf"
+    },
+    "5/26/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "The experts problem, the Randomized Weighted Majority algorithm",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec17-experts.pdf"
+    },
+    "5/28/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Follow the Perturbed Leader",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec18-ftpl.pdf"
+    },
+    "6/2/20": {
+      "course": "CSE 290A (Spring 2020)",
+      "topic": "Lower bounds for regret minimization, Yao's minimax lemma",
+      "kind": "handwritten lecture notes",
+      "href": "https://users.soe.ucsc.edu/~sesh/Teaching/2020/CSE290A/Slides/lec19-lower-bounds.pdf"
+    }
+  }
+}

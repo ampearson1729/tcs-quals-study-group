@@ -183,13 +183,13 @@
         "RA · Concentration inequalities"
       ],
       "sources": [
-        "3/30/21 & 4/1/21 · Bipartite matching & Hall’s theorem",
-        "4/6/21 & 4/8/21 · Network flows",
+        "3/30/21 & 4/1/21 · Bipartite matching & Edmonds’ blossom algorithm",
+        "4/6/21 & 4/8/21 · Max flow (Edmonds–Karp) & intro to linear programming",
         "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
       ],
       "source_notes": [
-        "CSE 202 (Spring 2021): 3/30 and 4/1 cover bipartite matching via augmenting paths and Hall’s theorem; 4/6 and 4/8 cover maximum flow, Ford–Fulkerson and max-flow/min-cut",
-        "Randomized algorithms (2020): 4/2, 4/7 and 4/28 develop Markov/Chebyshev bounds, exponential moments and Chernoff-type tail bounds used for concentration on graphs"
+        "CSE 202 (Spring 2021): 3/30 covers bipartite matching, alternating paths and Kőnig’s theorem; 4/1 Edmonds’ blossom algorithm; 4/6 max flow and Edmonds–Karp; 4/8 an introduction to linear programming",
+        "CSE 290A (Spring 2020): 4/2 the Hoeffding bound; 4/7 Chernoff bounds and high-probability bounds for quicksort; 4/28 moment generating functions and a proof of the Chernoff bound"
       ]
     },
     {
