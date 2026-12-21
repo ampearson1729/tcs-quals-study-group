@@ -382,6 +382,24 @@
     {
       "number": 22,
       "date": "2027-04-09",
+      "presenters": [
+        "Zoey"
+      ],
+      "title": "Chernoff Bounds and Packet Routing",
+      "description": "Chernoff bounds and their application to packet routing.",
+      "labels": [
+        "RA · Concentration inequalities"
+      ],
+      "sources": [
+        "4/2/20, 4/7/20 & 4/28/20 · Concentration & tail bounds"
+      ],
+      "source_notes": [
+        "4/2, 4/7 and 4/28 build up to Chernoff bounds"
+      ]
+    },
+    {
+      "number": 23,
+      "date": "2027-04-16",
       "presenters": [],
       "title": "Concentration and Load Balancing: Balls, Bins, and Poissonization",
       "labels": [
@@ -393,8 +411,8 @@
       "source_notes": []
     },
     {
-      "number": 23,
-      "date": "2027-04-16",
+      "number": 24,
+      "date": "2027-04-23",
       "presenters": [],
       "title": "Concentration and Load Balancing: Martingales",
       "labels": [
@@ -404,8 +422,8 @@
       "source_notes": []
     },
     {
-      "number": 24,
-      "date": "2027-04-23",
+      "number": 25,
+      "date": "2027-04-30",
       "presenters": [],
       "title": "Concentration and Load Balancing: The Power of Two Choices",
       "labels": [
@@ -415,8 +433,8 @@
       "source_notes": []
     },
     {
-      "number": 25,
-      "date": "2027-04-30",
+      "number": 26,
+      "date": "2027-05-07",
       "presenters": [],
       "title": "Streaming Algorithms",
       "labels": [
@@ -428,8 +446,8 @@
       "source_notes": []
     },
     {
-      "number": 26,
-      "date": "2027-05-07",
+      "number": 27,
+      "date": "2027-05-14",
       "presenters": [
         "Alex"
       ],
@@ -443,8 +461,8 @@
       "source_notes": []
     },
     {
-      "number": 27,
-      "date": "2027-05-14",
+      "number": 28,
+      "date": "2027-05-21",
       "presenters": [],
       "title": "Yao’s Minimax Lemma",
       "labels": [
@@ -453,17 +471,6 @@
       "sources": [
         "6/2/20"
       ],
-      "source_notes": []
-    },
-    {
-      "number": 28,
-      "date": "2027-05-21",
-      "presenters": [],
-      "title": "RA Full Mock Exam",
-      "labels": [
-        "RA · Mock exam"
-      ],
-      "sources": [],
       "source_notes": []
     },
     {
