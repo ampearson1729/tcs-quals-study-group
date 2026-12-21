@@ -231,7 +231,7 @@
       "presenters": [
         "Zoey"
       ],
-      "title": "LP Duality and Min-Cost Flow",
+      "title": "Intro to Duality: Max Flow/Min Cut",
       "labels": [
         "CO · Linear programming",
         "CO · Network flows and cuts"
@@ -247,7 +247,7 @@
       "presenters": [
         "Alex"
       ],
-      "title": "The Hungarian Algorithm",
+      "title": "Duality Continued: The Hungarian Algorithm for Min-Weight Bipartite Matching",
       "description": "The Hungarian algorithm for minimum-weight perfect bipartite matching.",
       "labels": [
         "CO · Graph matching"
