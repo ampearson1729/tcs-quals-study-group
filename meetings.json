@@ -409,7 +409,7 @@
       "number": 23,
       "date": "2027-04-16",
       "presenters": [],
-      "title": "Concentration and Load Balancing: Balls, Bins, and Poissonization",
+      "title": "Concentration and Load Balancing I: Balls, Bins, and Poissonization",
       "labels": [
         "RA · Concentration and load balancing"
       ],
@@ -422,7 +422,7 @@
       "number": 24,
       "date": "2027-04-23",
       "presenters": [],
-      "title": "Concentration and Load Balancing: Martingales",
+      "title": "Concentration and Load Balancing II: Martingales",
       "labels": [
         "RA · Concentration and load balancing"
       ],
@@ -433,7 +433,7 @@
       "number": 25,
       "date": "2027-04-30",
       "presenters": [],
-      "title": "Concentration and Load Balancing: The Power of Two Choices",
+      "title": "Concentration and Load Balancing III: The Power of Two Choices",
       "labels": [
         "RA · Concentration and load balancing"
       ],
@@ -486,12 +486,12 @@
       "presenters": [
         "Alex"
       ],
-      "title": "The Experts Problem",
+      "title": "The Experts Problem I: Randomized Weighted Majority and Follow the Perturbed Leader",
       "labels": [
         "Supplementary · Experts problem"
       ],
       "sources": [
-        "5/26/20 & 5/28/20 · Experts problem & Follow the Perturbed Leader"
+        "5/26/20 & 5/28/20 · Randomized Weighted Majority & Follow the Perturbed Leader"
       ],
       "source_notes": []
     },
@@ -499,12 +499,13 @@
       "number": 29,
       "date": "2027-05-28",
       "presenters": [],
-      "title": "Yao’s Minimax Lemma",
+      "title": "The Experts Problem II: Lower Bounds via Yao’s Minimax Lemma",
       "labels": [
-        "RA · Lower bounds methods"
+        "RA · Lower bounds methods",
+        "Supplementary · Experts problem"
       ],
       "sources": [
-        "6/2/20"
+        "6/2/20 · Lower bounds for regret minimization & Yao’s minimax lemma"
       ],
       "source_notes": []
     },
