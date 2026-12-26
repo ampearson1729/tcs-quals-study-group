@@ -241,7 +241,7 @@
         "CO · Network flows and cuts"
       ],
       "sources": [
-        "4/8/21, 4/13/21 & 4/15/21 · LP duality & min-cost flow"
+        "4/8/21, 4/13/21 & 4/15/21 · Intro to LP, LP duality & proof of max-flow/min-cut"
       ],
       "source_notes": []
     },
@@ -341,12 +341,11 @@
       "number": 19,
       "date": "2027-03-05",
       "presenters": [
-        "Alex",
         "Zoey"
       ],
-      "title": "Random Walks on Expanders",
+      "title": "Matroids and Submodular Functions",
       "labels": [
-        "RA · Random walks and expanders"
+        "CO · Matroids, Submodular functions"
       ],
       "sources": [],
       "source_notes": []
@@ -374,16 +373,16 @@
       "number": 21,
       "date": "2027-04-02",
       "presenters": [],
-      "title": "Partial Mock RA Exam",
-      "description": "Probability tools; concentration inequalities; basic algorithmic applications; importance sampling; concentration and load balancing; random walks and expanders; dimension reduction.",
+      "title": "Mock CO Exam",
+      "description": "All combinatorial optimization material: graph matching; network flows and cuts; linear programming; spectral graph methods; semidefinite programming; approximation algorithms; matroids and submodular functions.",
       "labels": [
-        "RA · Probability tools",
-        "RA · Concentration inequalities",
-        "RA · Basic algorithmic applications",
-        "RA · Importance sampling",
-        "RA · Concentration and load balancing",
-        "RA · Random walks and expanders",
-        "RA · Dimension reduction"
+        "CO · Graph matching",
+        "CO · Network flows and cuts",
+        "CO · Linear programming",
+        "CO · Spectral graph methods",
+        "CO · Semidefinite programming",
+        "CO · Approximation algorithms",
+        "CO · Matroids, Submodular functions"
       ],
       "sources": [],
       "source_notes": []
@@ -445,18 +444,45 @@
       "number": 26,
       "date": "2027-05-07",
       "presenters": [],
-      "title": "Streaming Algorithms",
+      "title": "Streaming Algorithms I: Counting Distinct Elements",
+      "description": "Introduction to streaming algorithms; counting distinct elements and the BJKST algorithm.",
       "labels": [
         "RA · Streaming algorithms"
       ],
       "sources": [
-        "5/14/20, 5/19/20 & 5/21/20"
+        "5/14/20 · Intro to streaming, counting distinct elements",
+        "5/19/20 · The BJKST algorithm (first part of the lecture)",
+        {
+          "text": "Chakrabarti, Data Stream Algorithms lecture notes, Ch. 2–3",
+          "href": "https://www.cs.dartmouth.edu/~ac/Teach/data-streams-lecnotes.pdf"
+        }
       ],
-      "source_notes": []
+      "source_notes": [
+        "The rest of 5/19/20 (heavy hitters, reservoir sampling) is covered in Streaming Algorithms II"
+      ]
     },
     {
       "number": 27,
       "date": "2027-05-14",
+      "presenters": [],
+      "title": "Streaming Algorithms II: Heavy Hitters, Reservoir Sampling, and Sketches",
+      "description": "Heavy hitters and reservoir sampling; the Count-Min sketch, estimating frequency moments, and the AMS second-moment sketch.",
+      "labels": [
+        "RA · Streaming algorithms"
+      ],
+      "sources": [
+        "5/19/20 · Heavy hitters & reservoir sampling (second part of the lecture)",
+        "5/21/20 · Count-Min sketch, frequency moments & the AMS sketch",
+        {
+          "text": "Chakrabarti, Data Stream Algorithms lecture notes, Ch. 1 and 5–7",
+          "href": "https://www.cs.dartmouth.edu/~ac/Teach/data-streams-lecnotes.pdf"
+        }
+      ],
+      "source_notes": []
+    },
+    {
+      "number": 28,
+      "date": "2027-05-21",
       "presenters": [
         "Alex"
       ],
@@ -465,13 +491,13 @@
         "Supplementary · Experts problem"
       ],
       "sources": [
-        "5/21/20, 5/26/20 & 5/28/20"
+        "5/26/20 & 5/28/20 · Experts problem & Follow the Perturbed Leader"
       ],
       "source_notes": []
     },
     {
-      "number": 28,
-      "date": "2027-05-21",
+      "number": 29,
+      "date": "2027-05-28",
       "presenters": [],
       "title": "Yao’s Minimax Lemma",
       "labels": [
@@ -480,19 +506,6 @@
       "sources": [
         "6/2/20"
       ],
-      "source_notes": []
-    },
-    {
-      "number": 29,
-      "date": "2027-05-28",
-      "presenters": [
-        "Zoey"
-      ],
-      "title": "Matroids and Submodular Functions",
-      "labels": [
-        "CO · Matroids, Submodular functions"
-      ],
-      "sources": [],
       "source_notes": []
     },
     {
